@@ -1,0 +1,14 @@
+.main-color{
+  color: #901E3E !important;
+}
+.second-color{
+  background-color: #33122a !important;
+  border-color: #33122a !important;
+}
+.btn-hover:hover{
+  background-color: #511D43 !important;
+}
+.input-search::placeholder{
+  color: whitesmoke !important;
+  text-transform: capitalize;
+}

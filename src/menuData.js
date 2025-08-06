@@ -1,0 +1,16 @@
+export const items = [
+    {id:Math.random() , title:'pancake maple syrup' , price:'50$' , category:'breakfast' , imgUrl:'images/pancakes.jpg'},
+    {id:Math.random() , title:'pizza plate food' , price:'50$' , category:'lunch' , imgUrl:'images/pizza.jpg'},
+    {id:Math.random() , title:'canape salmon appetizer' , price:'50$' , category:'dinner' , imgUrl:'images/canape.jpg'},
+    {id:Math.random() , title:'food dish cheese salad' , price:'50$' , category:'dinner' , imgUrl:'images/food.jpg'},
+    {id:Math.random() , title:'hamburger snack burger' , price:'50$' , category:'lunch' , imgUrl:'images/hamburger.jpg'},
+    {id:Math.random() , title:'croissant jam' , price:'70$' , category:'breakfast' , imgUrl:'images/croissants.jpg'},
+    {id:Math.random() , title:'breakfast toast food' , price:'120$' , category:'breakfast' , imgUrl:'images/breakfast.jpg'},
+    {id:Math.random() , title:'beef stack grill flesh' , price:'120$' , category:'dinner' , imgUrl:'images/beef.jpg'},
+    {id:Math.random() , title:'club sandwich fast food' , price:'120$' , category:'lunch' , imgUrl:'images/club-sandwich.jpg'},
+    {id:Math.random() , title:'bowl breakfast fruits' , price:'200$' , category:'breakfast' , imgUrl:'images/bowl.jpg'},
+    {id:Math.random() , title:'roasted chicken food' , price:'200$' , category:'dinner' , imgUrl:'images/roasted-chicken.jpg'},
+    {id:Math.random() , title:'meatloaf food meal' , price:'200$' , category:'lunch' , imgUrl:'images/meatloaf.jpg'},
+    {id:Math.random() , title:'noodles spaghetti pasta' , price:'200$' , category:'lunch' , imgUrl:'images/noodles.jpg'},
+    {id:Math.random() , title:'vegetables pan' , price:'200$' , category:'dinner' , imgUrl:'images/vegetable-pan.jpg'},
+]
